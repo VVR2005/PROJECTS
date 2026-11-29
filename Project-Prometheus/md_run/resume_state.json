@@ -1,0 +1,9 @@
+{
+  "mode": "vacuum",
+  "last_step": 5,
+  "total_steps": 5,
+  "timestep_ps": 0.004,
+  "report_interval": 1,
+  "frames_written": 5,
+  "topology_hash": "cf5e42f3fbd3e8dae37a26404edf84294ee6c58dace97ba36718b75d04102e4b"
+}

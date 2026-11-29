@@ -1,0 +1,3 @@
+Step: 5
+Percent Complete: 100%
+Potential Energy: -1178.8340181193462 kJ/mol

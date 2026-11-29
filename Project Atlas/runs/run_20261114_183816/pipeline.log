@@ -1,0 +1,3536 @@
+Project Atlas · QuickVina 2.5
+receptors=1 ligands=1 engine=qvina-w exh=1 cpu=4 ph=7.4 action=full
+outdir=/home/vr/Desktop/Project Atlas/runs/run_20261114_183816
+MGLTools: /home/vr/Applications/mgltools_x86_64Linux2_1.5.7.tar_/mgltools_x86_64Linux2_1.5.7/MGLToolsPckgs/AutoDockTools/Utilities24/prepare_receptor4.py
+processing 1 file(s)
+
+=== 1HSG.pdb ===
+chains: A, B
+residues: 199 | atoms: 1559
+elements: {'N': 265, 'C': 1014, 'O': 272, 'S': 8}
+waters: 127 | heterogens: {'MK1': 45, 'HOH': 127}
+altlocs: 0 | zero-occupancy atoms: 0 | duplicate atom names: 0
+missing residues: none
+non-standard residues: none
+missing heavy atoms: none
+chain breaks (>2.0 A C-N): 0
+disulfide candidates: none
+pLDDT (CA B-factor): mean 29.35 | min 13.2 | max 59.71
+   >=90: 0.0% | 70-90: 0.0% | 50-70: 3.5% | <50: 96.5%
+repair: waters removed
+repair: hydrogens added at pH 7.4
+cleaned: 198 residues, 3128 atoms -> /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/prepared/1HSG_clean.pdb
+PDBQT (meeko): /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/prepared/1HSG.pdbqt [1848 atoms]
+
+Done: 1/1 prepared with PDBQT
+1 molecule converted
+all-vs-all: 1 receptors x 1 ligands = 1 jobs
+running 1 jobs with 2 workers
+   WARNING: pose clashes (min dist 1.19 A)
+[qvina-w] 1HSG/1HSG_MK1 ...
+   best=-7.3  search=10.134s  total=12.81s  rc=0
+
+Summary -> /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/summary.csv  (1 jobs)
+Best 5:
+     -7.3  1HSG/1HSG_MK1
+  added sheet: summary  (1 rows, 9 cols)  <- summary.csv
+
+Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/reports/combined_results.xlsx  (1 CSV(s) considered)
+/home/vr/Applications/venv/lib/python3.11/site-packages/MDAnalysis/topology/tables.py:52: DeprecationWarning: Deprecated in version 2.8.0
+MDAnalysis.topology.tables has been moved to MDAnalysis.guesser.tables. This import point will be removed in MDAnalysis version 3.0.0
+  warnings.warn(wmsg, category=DeprecationWarning)
+INFO Ligand files (1):
+INFO   /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/docking/1HSG/1HSG_MK1.pdbqt
+INFO Receptor used as-is (with hydrogens).
+INFO Loaded 8 pose(s).
+INFO Computing ProLIF fingerprints (cutoff 6.0 A)...
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ifp_report.xlsx
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/aggregate.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose1.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose2.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose3.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose4.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose5.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose6.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose7.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose8.html
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose1.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 408 atoms.
+ Executive: Colored 126 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_PHE53_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_14" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_15/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_15/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_PHE53_15" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_16/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_16/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_17" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_18/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_18/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_18" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_19/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_19/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_19" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_PHE53_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_17' to group 'hydrophobic'.
+ Executive: adding 'pi_PHE53_15' to group 'pi'.
+ Executive: adding 'hbond_ARG8_16' to group 'hbond'.
+ Executive: adding 'hbond_GLY48_18' to group 'hbond'.
+ Executive: adding 'hbond_GLY48_19' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose1_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose2.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 426 atoms.
+ Executive: Colored 132 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ILE50_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_4" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_5/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_5/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP30_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_14" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ILE50_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP30_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_14' to group 'hydrophobic'.
+ Executive: adding 'hbond_ARG8_5' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose2_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose3.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 307 atoms.
+ Executive: Colored 97 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_PHE53_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_7" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_8/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_8/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_11" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_12/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_12/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASP29_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_15" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_PHE53_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_15' to group 'hydrophobic'.
+ Executive: adding 'hbond_ARG8_8' to group 'hbond'.
+ Executive: adding 'hbond_ASP29_12' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose3_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose4.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 337 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_TRP6_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_9/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_9/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_TRP6_9" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_10/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_10/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_14" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_15/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_15/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG87_15" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_17" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_TRP6_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_16' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_17' to group 'hydrophobic'.
+ Executive: adding 'hbond_TRP6_9' to group 'hbond'.
+ Executive: adding 'hbond_ARG87_15' to group 'hbond'.
+ Executive: adding 'pi_TRP6_10' to group 'pi'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose4_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose5.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 332 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_GLN92_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_15" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_16/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_16/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_16" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_17/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_17/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_17" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_18" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_19" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_20" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_21/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_21/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN88_21" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_GLN92_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_15' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_18' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_19' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_20' to group 'hydrophobic'.
+ Executive: adding 'pi_TRP6_16' to group 'pi'.
+ Executive: adding 'pi_TRP6_17' to group 'pi'.
+ Executive: adding 'hbond_ASN88_21' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose5_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose6.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 233 atoms.
+ Executive: Colored 74 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_3/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_3/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_3' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose6_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose7.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 247 atoms.
+ Executive: Colored 78 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_3/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_3/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_3" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_4/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_4/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_4" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_5/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_5/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_THR96_5" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_3' to group 'hbond'.
+ Executive: adding 'hbond_GLN2_4' to group 'hbond'.
+ Executive: adding 'hbond_THR96_5' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose7_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose8.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 214 atoms.
+ Executive: Colored 68 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_7" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_8/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_8/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_9" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_10/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_10/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_10" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_9' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_8' to group 'hbond'.
+ Executive: adding 'hbond_GLN2_10' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose8_ifp.pse
+INFO Done. Results in /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp
+/home/vr/Applications/venv/lib/python3.11/site-packages/MDAnalysis/topology/tables.py:52: DeprecationWarning: Deprecated in version 2.8.0
+MDAnalysis.topology.tables has been moved to MDAnalysis.guesser.tables. This import point will be removed in MDAnalysis version 3.0.0
+  warnings.warn(wmsg, category=DeprecationWarning)
+INFO Ligand files (1):
+INFO   /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/docking/1HSG/1HSG_MK1.pdbqt
+INFO Receptor used as-is (with hydrogens).
+INFO Loaded 8 pose(s).
+INFO Computing ProLIF fingerprints (cutoff 6.0 A)...
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ifp_report.xlsx
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/aggregate.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose1.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose2.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose3.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose4.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose5.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose6.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose7.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose8.html
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose1.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 408 atoms.
+ Executive: Colored 126 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASP29_1" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_2/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_2/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_2" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_3/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_3/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_3" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_4/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_4/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_15" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_17" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_18" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_19/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_19/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_PHE53_19" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASP29_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_15' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_16' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_17' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_18' to group 'hydrophobic'.
+ Executive: adding 'hbond_GLY48_2' to group 'hbond'.
+ Executive: adding 'hbond_GLY48_3' to group 'hbond'.
+ Executive: adding 'hbond_ARG8_4' to group 'hbond'.
+ Executive: adding 'pi_PHE53_19' to group 'pi'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose1_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose2.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 426 atoms.
+ Executive: Colored 132 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASP29_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_3" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_4/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_4/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP30_14" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASP29_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP30_14' to group 'hydrophobic'.
+ Executive: adding 'hbond_ARG8_4' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose2_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose3.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 307 atoms.
+ Executive: Colored 97 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_TRP6_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_6" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_7/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_7/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASP29_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_10" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_11/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_11/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_15" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_TRP6_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_15' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASP29_7' to group 'hbond'.
+ Executive: adding 'hbond_ARG8_11' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose3_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose4.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 337 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ ObjMol: created lp_1/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_1/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG87_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_13" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_14/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_14/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_TRP6_14" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_15/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_15/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_15" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_17" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hbond_ARG87_1' to group 'hbond'.
+ Executive: adding 'hbond_TRP6_14' to group 'hbond'.
+ Executive: adding 'hydrophobic_GLN7_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_16' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_17' to group 'hydrophobic'.
+ Executive: adding 'pi_TRP6_15' to group 'pi'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose4_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose5.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 332 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_GLN92_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_15" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_16/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_16/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_16" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_17/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_17/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_17" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_18" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_19" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_20" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_21/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_21/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN88_21" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_GLN92_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_15' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_18' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_19' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_20' to group 'hydrophobic'.
+ Executive: adding 'pi_TRP6_16' to group 'pi'.
+ Executive: adding 'pi_TRP6_17' to group 'pi'.
+ Executive: adding 'hbond_ASN88_21' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose5_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose6.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 233 atoms.
+ Executive: Colored 74 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_3/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_3/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_3' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose6_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose7.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 247 atoms.
+ Executive: Colored 78 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ ObjMol: created lp_1/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_1/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_THR96_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_3" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_4/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_4/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_4" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_5/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_5/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_5" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hbond_THR96_1' to group 'hbond'.
+ Executive: adding 'hbond_ASN98_4' to group 'hbond'.
+ Executive: adding 'hbond_GLN2_5' to group 'hbond'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_3' to group 'hydrophobic'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose7_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose8.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 214 atoms.
+ Executive: Colored 68 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_8" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_9/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_9/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_9" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_10/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_10/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_10" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_8' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_9' to group 'hbond'.
+ Executive: adding 'hbond_GLN2_10' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Label: labelled 1 atoms.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose8_ifp.pse
+INFO Done. Results in /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp
+/home/vr/Applications/venv/lib/python3.11/site-packages/MDAnalysis/topology/tables.py:52: DeprecationWarning: Deprecated in version 2.8.0
+MDAnalysis.topology.tables has been moved to MDAnalysis.guesser.tables. This import point will be removed in MDAnalysis version 3.0.0
+  warnings.warn(wmsg, category=DeprecationWarning)
+INFO Ligand files (1):
+INFO   /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/docking/1HSG/1HSG_MK1.pdbqt
+INFO Receptor used as-is (with hydrogens).
+INFO Loaded 8 pose(s).
+INFO Computing ProLIF fingerprints (cutoff 6.0 A)...
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ifp_report.xlsx
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/aggregate.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose1.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose2.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose3.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose4.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose5.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose6.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose7.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose8.html
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose1.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 408 atoms.
+ Executive: Colored 126 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ ObjMol: created lp_1/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_1/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_15" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_16/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_16/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_PHE53_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_17" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_18/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_18/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_18" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_19/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_19/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_19" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hbond_ARG8_1' to group 'hbond'.
+ Executive: adding 'hbond_GLY48_18' to group 'hbond'.
+ Executive: adding 'hbond_GLY48_19' to group 'hbond'.
+ Executive: adding 'hydrophobic_PHE53_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_15' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_17' to group 'hydrophobic'.
+ Executive: adding 'pi_PHE53_16' to group 'pi'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose1_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose2.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 426 atoms.
+ Executive: Colored 132 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ ObjMol: created lp_1/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_1/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP30_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_14" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hbond_ARG8_1' to group 'hbond'.
+ Executive: adding 'hydrophobic_ILE50_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP30_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_14' to group 'hydrophobic'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose2_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose3.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 307 atoms.
+ Executive: Colored 97 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_TRP6_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_9" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_10/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_10/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASP29_10" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_11/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_11/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_15" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_TRP6_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_15' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASP29_10' to group 'hbond'.
+ Executive: adding 'hbond_ARG8_11' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose3_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose4.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 337 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_TRP6_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_9/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_9/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_TRP6_9" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_10/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_10/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_12" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_13/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_13/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG87_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_15" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_17" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_TRP6_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_15' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_16' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_17' to group 'hydrophobic'.
+ Executive: adding 'hbond_TRP6_9' to group 'hbond'.
+ Executive: adding 'hbond_ARG87_13' to group 'hbond'.
+ Executive: adding 'pi_TRP6_10' to group 'pi'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose4_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose5.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 332 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_TRP6_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_14" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_15/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_15/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_15" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_16/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_16/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_17" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_18" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_19" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_20/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_20/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN88_20" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN92_21" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_TRP6_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_17' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_18' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_19' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN92_21' to group 'hydrophobic'.
+ Executive: adding 'pi_TRP6_15' to group 'pi'.
+ Executive: adding 'pi_TRP6_16' to group 'pi'.
+ Executive: adding 'hbond_ASN88_20' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose5_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose6.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 233 atoms.
+ Executive: Colored 74 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_3/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_3/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_3' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose6_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose7.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 247 atoms.
+ Executive: Colored 78 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ ObjMol: created lp_1/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_1/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_THR96_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_3" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_4/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_4/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_4" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_5/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_5/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_5" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hbond_THR96_1' to group 'hbond'.
+ Executive: adding 'hbond_ASN98_4' to group 'hbond'.
+ Executive: adding 'hbond_GLN2_5' to group 'hbond'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_3' to group 'hydrophobic'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose7_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose8.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 214 atoms.
+ Executive: Colored 68 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_8" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_9/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_9/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_9" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_10/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_10/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_10" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_8' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_9' to group 'hbond'.
+ Executive: adding 'hbond_GLN2_10' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose8_ifp.pse
+INFO Done. Results in /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp
+/home/vr/Applications/venv/lib/python3.11/site-packages/MDAnalysis/topology/tables.py:52: DeprecationWarning: Deprecated in version 2.8.0
+MDAnalysis.topology.tables has been moved to MDAnalysis.guesser.tables. This import point will be removed in MDAnalysis version 3.0.0
+  warnings.warn(wmsg, category=DeprecationWarning)
+INFO Ligand files (1):
+INFO   /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/docking/1HSG/1HSG_MK1.pdbqt
+INFO Receptor used as-is (with hydrogens).
+INFO Loaded 8 pose(s).
+INFO Computing ProLIF fingerprints (cutoff 6.0 A)...
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ifp_report.xlsx
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/aggregate.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose1.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose2.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose3.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose4.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose5.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose6.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose7.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose8.html
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose1.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 408 atoms.
+ Executive: Colored 126 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ ObjMol: created lp_1/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_1/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_1" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_2/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_2/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_15" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_16" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_17/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_17/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_PHE53_17" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_18" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_19/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_19/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_19" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hbond_GLY48_1' to group 'hbond'.
+ Executive: adding 'hbond_GLY48_2' to group 'hbond'.
+ Executive: adding 'hbond_ARG8_19' to group 'hbond'.
+ Executive: adding 'hydrophobic_PHE53_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_15' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_16' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_18' to group 'hydrophobic'.
+ Executive: adding 'pi_PHE53_17' to group 'pi'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose1_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose2.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 426 atoms.
+ Executive: Colored 132 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASP30_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_8" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_9/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_9/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_14" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASP30_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_14' to group 'hydrophobic'.
+ Executive: adding 'hbond_ARG8_9' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose2_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose3.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 307 atoms.
+ Executive: Colored 97 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_PHE53_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_8/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_8/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_14" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_15/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_15/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASP29_15" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_PHE53_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_14' to group 'hydrophobic'.
+ Executive: adding 'hbond_ARG8_8' to group 'hbond'.
+ Executive: adding 'hbond_ASP29_15' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose3_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose4.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 337 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_GLN7_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_12" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_13/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_13/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_TRP6_13" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_14/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_14/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_15" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_16" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_17/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_17/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG87_17" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_GLN7_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_15' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_16' to group 'hydrophobic'.
+ Executive: adding 'hbond_TRP6_13' to group 'hbond'.
+ Executive: adding 'hbond_ARG87_17' to group 'hbond'.
+ Executive: adding 'pi_TRP6_14' to group 'pi'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose4_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose5.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 332 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_TRP6_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_14" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_15/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_15/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_15" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_16/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_16/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN92_17" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_18" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_19" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_20" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_21/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_21/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN88_21" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_TRP6_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN92_17' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_18' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_19' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_20' to group 'hydrophobic'.
+ Executive: adding 'pi_TRP6_15' to group 'pi'.
+ Executive: adding 'pi_TRP6_16' to group 'pi'.
+ Executive: adding 'hbond_ASN88_21' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose5_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose6.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 233 atoms.
+ Executive: Colored 74 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_3/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_3/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_3' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose6_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose7.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 247 atoms.
+ Executive: Colored 78 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_3/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_3/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_3" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_4/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_4/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_THR96_4" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_5/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_5/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_5" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_3' to group 'hbond'.
+ Executive: adding 'hbond_THR96_4' to group 'hbond'.
+ Executive: adding 'hbond_GLN2_5' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose7_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose8.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 214 atoms.
+ Executive: Colored 68 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_7" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_8/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_8/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_9" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_10/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_10/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_10" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_9' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_8' to group 'hbond'.
+ Executive: adding 'hbond_GLN2_10' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to white.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to blue.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to grey50.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose8_ifp.pse
+INFO Done. Results in /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp
+/home/vr/Applications/venv/lib/python3.11/site-packages/MDAnalysis/topology/tables.py:52: DeprecationWarning: Deprecated in version 2.8.0
+MDAnalysis.topology.tables has been moved to MDAnalysis.guesser.tables. This import point will be removed in MDAnalysis version 3.0.0
+  warnings.warn(wmsg, category=DeprecationWarning)
+INFO Ligand files (1):
+INFO   /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/docking/1HSG/1HSG_MK1.pdbqt
+INFO Receptor used as-is (with hydrogens).
+INFO Loaded 8 pose(s).
+INFO Computing ProLIF fingerprints (cutoff 6.0 A)...
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ifp_report.xlsx
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/aggregate.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose1.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose2.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose3.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose4.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose5.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose6.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose7.html
+INFO Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/lignetwork/pose8.html
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose1.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 408 atoms.
+ Executive: Colored 126 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_PHE53_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_14" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_15/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_15/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_PHE53_15" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_16/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_16/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_16" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_17/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_17/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLY48_17" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_18/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_18/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_18" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_19" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_PHE53_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_19' to group 'hydrophobic'.
+ Executive: adding 'pi_PHE53_15' to group 'pi'.
+ Executive: adding 'hbond_GLY48_16' to group 'hbond'.
+ Executive: adding 'hbond_GLY48_17' to group 'hbond'.
+ Executive: adding 'hbond_ARG8_18' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose1_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose2.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 426 atoms.
+ Executive: Colored 132 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ILE47_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP30_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_10" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_11/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_11/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE50_14" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ILE47_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP30_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE50_14' to group 'hydrophobic'.
+ Executive: adding 'hbond_ARG8_11' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose2_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose3.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 307 atoms.
+ Executive: Colored 97 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_PHE53_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_PHE53_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ILE47_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASP29_7" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_8/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_8/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASP29_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_12/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_12/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG8_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_15" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_PHE53_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_PHE53_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ILE47_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASP29_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_15' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASP29_8' to group 'hbond'.
+ Executive: adding 'hbond_ARG8_12' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose3_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose4.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 337 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN88_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN7_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_14" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_15/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_15/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_TRP6_15" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_16/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_16/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_16" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_17/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_17/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ARG87_17" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN88_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN7_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_14' to group 'hydrophobic'.
+ Executive: adding 'hbond_TRP6_15' to group 'hbond'.
+ Executive: adding 'hbond_ARG87_17' to group 'hbond'.
+ Executive: adding 'pi_TRP6_16' to group 'pi'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose4_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose5.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 332 atoms.
+ Executive: Colored 103 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN88_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN88_3" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_4/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_4/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN88_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_GLN92_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_9" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_10" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_11" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_12" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_13" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_14" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_15" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_16" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_17" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_18" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_TRP6_19" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_20/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_20/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_20" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_21/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_21/PSDO/P/PSD`1 /PS1
+ Executive: object "pi_TRP6_21" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN88_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN88_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_GLN92_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_9' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_10' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_11' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_12' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_13' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_14' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_15' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_16' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_17' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_18' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_TRP6_19' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN88_4' to group 'hbond'.
+ Executive: adding 'pi_TRP6_20' to group 'pi'.
+ Executive: adding 'pi_TRP6_21' to group 'pi'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose5_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose6.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 233 atoms.
+ Executive: Colored 74 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ Executive: object "hydrophobic_ASN98_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_3/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_3/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hydrophobic_ASN98_1' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hbond_ASN98_3' to group 'hbond'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose6_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose7.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 247 atoms.
+ Executive: Colored 78 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ ObjMol: created lp_1/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_1/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_1" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_2/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_2/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_THR96_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_4" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_5/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_5/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_5" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hbond_GLN2_1' to group 'hbond'.
+ Executive: adding 'hbond_THR96_2' to group 'hbond'.
+ Executive: adding 'hbond_ASN98_5' to group 'hbond'.
+ Executive: adding 'hydrophobic_ASN98_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_4' to group 'hydrophobic'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose7_ifp.pse
+ Warning: 'protein' may become a reserved selection keyword in the future
+ ObjectMolecule: Read crystal symmetry information.
+ CmdLoad: "" loaded as "protein".
+ CmdLoad: "/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/ligand_pose8.sdf" loaded as "ligand".
+ Executive: Colored 3128 atoms and 1 object.
+ Setting: cartoon_transparency set to 0.35000 in object "protein".
+ Setting: stick_radius set to 0.22000.
+ Executive: Colored 36 atoms.
+ Executive: Colored 4 atoms.
+ Executive: Colored 5 atoms.
+ Executive: Colored 6 atoms.
+ Selector: selection "pocket" defined with 214 atoms.
+ Executive: Colored 68 atoms.
+ Setting: dash_gap set to 0.35000.
+ Setting: dash_length set to 0.40000.
+ Setting: dash_radius set to 0.06000.
+ Setting: dash_width set to 1.50000.
+ Setting: dash_round_ends set to off.
+ Setting: label_size set to 12.00000.
+ Setting: label_color set to black.
+ Setting: ray_trace_mode set to 1.
+ Setting: antialias set to 2.
+ ObjMol: created lp_1/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_1/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_GLN2_1" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_2" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_3" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_4" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_5" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_6" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_7" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_8" created.
+ Executive: Colored 1 object.
+ Executive: object "hydrophobic_ASN98_9" created.
+ Executive: Colored 1 object.
+ ObjMol: created lp_10/PSDO/P/PSD`1 /PS1
+ ObjMol: created pp_10/PSDO/P/PSD`1 /PS1
+ Executive: object "hbond_ASN98_10" created.
+ Executive: Colored 1 object.
+ Executive: adding 'hbond_GLN2_1' to group 'hbond'.
+ Executive: adding 'hbond_ASN98_10' to group 'hbond'.
+ Executive: adding 'hydrophobic_ASN98_2' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_3' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_4' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_5' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_6' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_7' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_8' to group 'hydrophobic'.
+ Executive: adding 'hydrophobic_ASN98_9' to group 'hydrophobic'.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Label: labelled 1 atoms.
+ Setting: label_size set to 16.00000.
+ Setting: label_color set to yellow.
+ Setting: sphere_scale set to 0.15000.
+INFO Saved /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp/pose8_ifp.pse
+INFO Done. Results in /home/vr/Desktop/Project Atlas/runs/run_20261114_183816/ifp

@@ -1,0 +1,2 @@
+label,receptor,ligand,best_affinity,search_sec,total_sec,rc,min_dist,out
+1HSG/1HSG_MK1,1HSG,1HSG_MK1,-7.3,10.134,12.81,0,1.19,/home/vr/Desktop/Project Atlas/runs/run_20261114_183816/docking/1HSG/1HSG_MK1.pdbqt

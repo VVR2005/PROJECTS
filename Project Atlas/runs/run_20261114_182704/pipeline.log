@@ -1,0 +1,3 @@
+Project Atlas · QuickVina 2.5
+receptors=1 ligands=1 engine=qvina-w exh=8 cpu=4 ph=7.4 action=full
+outdir=/home/vr/Desktop/Project Atlas/runs/run_20261114_182704

@@ -1,0 +1,667 @@
+{
+  "communities": {
+    "0": [
+      "analysis_contact",
+      "analysis_contact_main",
+      "analysis_contact_rationale_2",
+      "analysis_dccm",
+      "analysis_dccm_main",
+      "analysis_dccm_rationale_2",
+      "analysis_density",
+      "analysis_density_main",
+      "analysis_density_rationale_2",
+      "analysis_energy_trace",
+      "analysis_energy_trace_main",
+      "analysis_energy_trace_rationale_2",
+      "analysis_hbond",
+      "analysis_hbond_main",
+      "analysis_hbond_rationale_2",
+      "analysis_ligand_rmsd",
+      "analysis_ligand_rmsd_internal",
+      "analysis_ligand_rmsd_internal_main",
+      "analysis_ligand_rmsd_internal_rationale_2",
+      "analysis_ligand_rmsd_main",
+      "analysis_ligand_rmsd_rationale_2",
+      "analysis_pca",
+      "analysis_pca_main",
+      "analysis_pca_rationale_2",
+      "analysis_rg",
+      "analysis_rg_main",
+      "analysis_rg_rationale_2",
+      "analysis_rmsd",
+      "analysis_rmsd_main",
+      "analysis_rmsd_rationale_2",
+      "analysis_rmsf",
+      "analysis_rmsf_main",
+      "analysis_rmsf_rationale_2",
+      "analysis_sasa",
+      "analysis_sasa_main",
+      "analysis_sasa_rationale_2",
+      "analysis_secondary_structure",
+      "analysis_secondary_structure_main",
+      "analysis_secondary_structure_rationale_2",
+      "argparse",
+      "matplotlib_pyplot",
+      "matplotlib_ticker",
+      "os",
+      "sys"
+    ],
+    "1": [
+      "analysis_prometheus",
+      "analysis_prometheus_ask_path",
+      "analysis_prometheus_autodetect_from_dir",
+      "analysis_prometheus_box",
+      "analysis_prometheus_check_deps",
+      "analysis_prometheus_collect_inputs",
+      "analysis_prometheus_confirm",
+      "analysis_prometheus_detect_python",
+      "analysis_prometheus_die",
+      "analysis_prometheus_draw_menu",
+      "analysis_prometheus_error",
+      "analysis_prometheus_ext_of",
+      "analysis_prometheus_file_size",
+      "analysis_prometheus_fix_swapped_inputs",
+      "analysis_prometheus_have",
+      "analysis_prometheus_hide_cursor",
+      "analysis_prometheus_in_list",
+      "analysis_prometheus_info",
+      "analysis_prometheus_ligand_candidates",
+      "analysis_prometheus_lower",
+      "analysis_prometheus_main",
+      "analysis_prometheus_menu",
+      "analysis_prometheus_menu_fzf",
+      "analysis_prometheus_needs_ligand_for",
+      "analysis_prometheus_ok",
+      "analysis_prometheus_path_of",
+      "analysis_prometheus_print_input_examples",
+      "analysis_prometheus_read_key",
+      "analysis_prometheus_repeat_char",
+      "analysis_prometheus_rule",
+      "analysis_prometheus_run_all",
+      "analysis_prometheus_scan_dir",
+      "analysis_prometheus_selected",
+      "analysis_prometheus_sh__entry",
+      "analysis_prometheus_show_cursor",
+      "analysis_prometheus_topo_rank",
+      "analysis_prometheus_traj_rank",
+      "analysis_prometheus_usage",
+      "analysis_prometheus_warn"
+    ],
+    "2": [
+      "analysis_indicator",
+      "analysis_indicator_arcdot",
+      "analysis_indicator_axes",
+      "analysis_indicator_band_colour",
+      "analysis_indicator_band_word",
+      "analysis_indicator_blocks",
+      "analysis_indicator_capsule",
+      "analysis_indicator_chips",
+      "analysis_indicator_dot",
+      "analysis_indicator_draw",
+      "analysis_indicator_draw_chip",
+      "analysis_indicator_gauge",
+      "analysis_indicator_grad",
+      "analysis_indicator_hatch",
+      "analysis_indicator_metro",
+      "analysis_indicator_minimal",
+      "analysis_indicator_needle",
+      "analysis_indicator_raildot",
+      "analysis_indicator_rationale_2",
+      "analysis_indicator_rationale_307",
+      "analysis_indicator_rationale_321",
+      "analysis_indicator_rationale_42",
+      "analysis_indicator_rationale_62",
+      "analysis_indicator_rationale_85",
+      "analysis_indicator_ring",
+      "analysis_indicator_round",
+      "analysis_indicator_segmented",
+      "analysis_indicator_slider",
+      "analysis_indicator_sq_axes",
+      "analysis_indicator_thermo",
+      "analysis_indicator_ticks",
+      "analysis_make_report_draw_indicator",
+      "analysis_make_report_rationale_1164",
+      "matplotlib_colors",
+      "matplotlib_patches",
+      "numpy"
+    ],
+    "3": [
+      "builtins",
+      "glob",
+      "json",
+      "math",
+      "mdtraj_reporters",
+      "openff_toolkit_topology",
+      "openmm",
+      "openmm_app",
+      "openmm_unit",
+      "openmmforcefields_generators",
+      "pdbfixer",
+      "pickle",
+      "prometheus",
+      "prometheus_boxed_print",
+      "prometheus_precision_used",
+      "prometheus_rationale_315",
+      "prometheus_rationale_559",
+      "prometheus_rationale_629",
+      "prometheus_rationale_92",
+      "random",
+      "rdkit",
+      "rdkit_chem",
+      "rdkit_geometry",
+      "shutil",
+      "subprocess",
+      "time"
+    ],
+    "4": [
+      "analysis_make_report",
+      "analysis_make_report_rationale_155",
+      "analysis_make_report_rationale_2",
+      "analysis_make_report_rationale_393",
+      "analysis_make_report_rationale_593",
+      "analysis_make_report_svg_aspect",
+      "analysis_make_report_svg_to_pdf_page",
+      "analysis_make_report_unit_suffix",
+      "cairosvg",
+      "datetime",
+      "matplotlib",
+      "matplotlib_backends_backend_pdf",
+      "pypdf",
+      "re",
+      "reportlab_graphics",
+      "reportlab_lib_colors",
+      "reportlab_lib_pagesizes",
+      "reportlab_lib_utils",
+      "reportlab_pdfbase",
+      "reportlab_pdfbase_ttfonts",
+      "reportlab_pdfgen",
+      "svglib_svglib",
+      "tempfile",
+      "textwrap"
+    ],
+    "5": [
+      "prometheus_enable_line_buffering",
+      "prometheus_get_run_times",
+      "prometheus_interactive_mode",
+      "prometheus_interactive_mode_ask_choice",
+      "prometheus_interactive_mode_ask_number",
+      "prometheus_interactive_mode_ask_string",
+      "prometheus_interactive_mode_ask_yesno",
+      "prometheus_main",
+      "prometheus_main_flush",
+      "prometheus_main_init",
+      "prometheus_main_write",
+      "prometheus_parse_batch_file",
+      "prometheus_preflight_checks",
+      "prometheus_print_intro_banner",
+      "prometheus_print_run_requirements",
+      "prometheus_print_transfer_pack",
+      "prometheus_rationale_135",
+      "prometheus_rationale_2472",
+      "prometheus_rationale_2675",
+      "prometheus_rationale_2721",
+      "prometheus_rationale_2857",
+      "prometheus_run_single_sample"
+    ],
+    "6": [
+      "prometheus_adaptive_minimization",
+      "prometheus_apply_failsafe_hmr",
+      "prometheus_check_system_stability",
+      "prometheus_file_digest",
+      "prometheus_get_best_reporter",
+      "prometheus_load_cached_system",
+      "prometheus_load_checkpoint",
+      "prometheus_rationale_1799",
+      "prometheus_rationale_1836",
+      "prometheus_rationale_634",
+      "prometheus_rationale_654",
+      "prometheus_run_benchmark",
+      "prometheus_safe_clear_reporters",
+      "prometheus_save_cached_system",
+      "prometheus_save_checkpoint",
+      "prometheus_set_random_seed_safe",
+      "prometheus_setup_and_run",
+      "prometheus_setup_and_run_sigterm_handler",
+      "prometheus_topology_signature",
+      "prometheus_write_resume_state"
+    ],
+    "7": [
+      "analysis_config",
+      "analysis_config_get",
+      "analysis_config_ions",
+      "analysis_config_load",
+      "analysis_config_merge",
+      "analysis_config_rationale_101",
+      "analysis_config_rationale_112",
+      "analysis_config_rationale_124",
+      "analysis_config_rationale_144",
+      "analysis_config_rationale_154",
+      "analysis_config_rationale_159",
+      "analysis_config_rationale_164",
+      "analysis_config_rationale_2",
+      "analysis_config_rationale_79",
+      "analysis_config_structural_metals",
+      "analysis_config_toml_path",
+      "analysis_config_water"
+    ],
+    "8": [
+      "analysis_mdcore",
+      "analysis_mdcore_count_axis",
+      "analysis_mdcore_do_density",
+      "analysis_mdcore_do_dssp",
+      "analysis_mdcore_do_rmsd",
+      "analysis_mdcore_do_sasa",
+      "analysis_mdcore_find_ligand",
+      "analysis_mdcore_heavy",
+      "analysis_mdcore_rationale_1",
+      "analysis_mdcore_rationale_1147",
+      "analysis_mdcore_rationale_513",
+      "analysis_mdcore_rationale_880",
+      "mdtraj",
+      "openpyxl",
+      "openpyxl_styles"
+    ],
+    "9": [
+      "analysis_snapgrid",
+      "analysis_snapgrid_average_snapshots",
+      "analysis_snapgrid_average_snapshots_save",
+      "analysis_snapgrid_check_uniform",
+      "analysis_snapgrid_composite",
+      "analysis_snapgrid_create_super_grid",
+      "analysis_snapgrid_list_images",
+      "analysis_snapgrid_load_font",
+      "analysis_snapgrid_main",
+      "analysis_snapgrid_rationale_144",
+      "analysis_snapgrid_rationale_2",
+      "analysis_snapgrid_rationale_69",
+      "analysis_snapgrid_rationale_79",
+      "analysis_snapgrid_rationale_94",
+      "pil"
+    ],
+    "10": [
+      "prometheus_ambertools_available",
+      "prometheus_build_ligand_template_generator",
+      "prometheus_classify_residues",
+      "prometheus_extract_residue_as_rdkit_mol",
+      "prometheus_prepare_ligand_from_template",
+      "prometheus_rationale_1009",
+      "prometheus_rationale_1026",
+      "prometheus_rationale_1035",
+      "prometheus_rationale_950",
+      "prometheus_resolve_ligand_ff",
+      "prometheus_run_split_fix_merge",
+      "prometheus_sanitize_pdb_atom_names",
+      "prometheus_transfer_coordinates",
+      "prometheus_write_ligand_pdb_unique"
+    ],
+    "11": [
+      "prometheus_run",
+      "prometheus_run_ask_text",
+      "prometheus_run_ask_yn",
+      "prometheus_run_die",
+      "prometheus_run_error",
+      "prometheus_run_hide_cursor",
+      "prometheus_run_info",
+      "prometheus_run_ok",
+      "prometheus_run_rule",
+      "prometheus_run_select_one",
+      "prometheus_run_sh__entry",
+      "prometheus_run_show_cursor",
+      "prometheus_run_usage",
+      "prometheus_run_warn"
+    ],
+    "12": [
+      "analysis_make_report_build_report",
+      "analysis_make_report_build_report_panel",
+      "analysis_make_report_build_report_rule",
+      "analysis_make_report_draw_analysis_page_rl",
+      "analysis_make_report_draw_contact_sheet",
+      "analysis_make_report_find_dir",
+      "analysis_make_report_main",
+      "analysis_make_report_rationale_138",
+      "analysis_make_report_rationale_180",
+      "analysis_make_report_rationale_693",
+      "analysis_make_report_stat_line"
+    ],
+    "13": [
+      "analysis_make_report_fmt",
+      "analysis_make_report_indicator_for",
+      "analysis_make_report_overview_rows",
+      "analysis_make_report_rationale_1029",
+      "analysis_make_report_rationale_1104",
+      "analysis_make_report_rationale_455",
+      "analysis_make_report_rationale_508",
+      "analysis_make_report_rationale_533",
+      "analysis_make_report_rmsf_note",
+      "analysis_make_report_series_status",
+      "analysis_make_report_trend_note"
+    ],
+    "14": [
+      "analysis_mdcore_block_sem",
+      "analysis_mdcore_drift_test",
+      "analysis_mdcore_ess_tau",
+      "analysis_mdcore_print_stats",
+      "analysis_mdcore_rationale_1161",
+      "analysis_mdcore_rationale_187",
+      "analysis_mdcore_rationale_214",
+      "analysis_mdcore_rationale_263",
+      "analysis_mdcore_summary"
+    ],
+    "15": [
+      "prometheus_detect_threads",
+      "prometheus_get_best_platform",
+      "prometheus_get_best_platform_gpu_tune",
+      "prometheus_get_best_platform_gpu_tune_set",
+      "prometheus_rationale_447",
+      "prometheus_rationale_480",
+      "prometheus_rationale_497",
+      "prometheus_supported_precisions"
+    ],
+    "16": [
+      "analysis_mdcore_is_mult",
+      "analysis_mdcore_nice_step",
+      "analysis_mdcore_rationale_1061",
+      "analysis_mdcore_rationale_1078",
+      "analysis_mdcore_rationale_1183",
+      "analysis_mdcore_round_ylim",
+      "analysis_mdcore_save_svg"
+    ],
+    "17": [
+      "prometheus_center_solute_complex",
+      "prometheus_center_solvated_system_in_box",
+      "prometheus_rationale_328",
+      "prometheus_section",
+      "prometheus_solvate_system",
+      "prometheus_solvate_system_make_forcefield",
+      "prometheus_wrap_ligand_to_protein"
+    ],
+    "18": [
+      "analysis_make_report_first_frame_is_zero",
+      "analysis_make_report_rationale_368",
+      "analysis_make_report_rationale_424",
+      "analysis_make_report_rationale_441",
+      "analysis_make_report_series_rows",
+      "analysis_make_report_values"
+    ],
+    "19": [
+      "analysis_make_report_pca_note",
+      "analysis_make_report_pca_projection",
+      "analysis_make_report_rationale_1073",
+      "analysis_make_report_rationale_513",
+      "analysis_make_report_read_csv",
+      "csv"
+    ],
+    "20": [
+      "analysis_mdcore_rationale_1005",
+      "analysis_mdcore_rationale_1044",
+      "analysis_mdcore_rationale_1139",
+      "analysis_mdcore_style",
+      "analysis_mdcore_style_legend",
+      "analysis_mdcore_style_legend_handle"
+    ],
+    "21": [
+      "prometheus_boxedsection",
+      "prometheus_boxedsection_enter",
+      "prometheus_boxedsection_enter_boxed",
+      "prometheus_boxedsection_exit",
+      "prometheus_boxedsection_init",
+      "prometheus_rationale_285"
+    ],
+    "22": [
+      "prometheus_count_good_dcd_frames",
+      "prometheus_patch_dcd_frame_count",
+      "prometheus_rationale_1651",
+      "prometheus_rationale_1692",
+      "prometheus_seamless_preflight",
+      "prometheus_truncate_dcd_to"
+    ],
+    "23": [
+      "analysis_make_report_block",
+      "analysis_make_report_rationale_400",
+      "analysis_make_report_rationale_411",
+      "analysis_make_report_wrap"
+    ],
+    "24": [
+      "analysis_make_report_draw_table",
+      "analysis_make_report_isnum",
+      "analysis_make_report_rationale_289",
+      "analysis_make_report_rationale_298"
+    ],
+    "25": [
+      "analysis_make_report_extreme_table",
+      "analysis_make_report_rationale_211",
+      "analysis_make_report_rationale_220",
+      "analysis_make_report_same_number"
+    ],
+    "26": [
+      "analysis_mdcore_check_input_roles",
+      "analysis_mdcore_load",
+      "analysis_mdcore_rationale_394",
+      "analysis_mdcore_rationale_69"
+    ],
+    "27": [
+      "analysis_mdcore_prepare",
+      "analysis_mdcore_protein_fits_in_half_box",
+      "analysis_mdcore_rationale_435",
+      "analysis_mdcore_rationale_456"
+    ],
+    "28": [
+      "prometheus_lig_dist_index_sets",
+      "prometheus_min_ligand_protein_distance",
+      "prometheus_rationale_1613"
+    ],
+    "29": [
+      "analysis_mdcore_do_contacts",
+      "analysis_mdcore_rationale_822"
+    ],
+    "30": [
+      "analysis_mdcore_do_dccm",
+      "analysis_mdcore_rationale_935"
+    ],
+    "31": [
+      "analysis_mdcore_do_hbonds",
+      "analysis_mdcore_rationale_595"
+    ],
+    "32": [
+      "analysis_mdcore_do_ligand_rmsd",
+      "analysis_mdcore_rationale_585"
+    ],
+    "33": [
+      "analysis_mdcore_do_pca",
+      "analysis_mdcore_rationale_910"
+    ],
+    "34": [
+      "analysis_mdcore_do_rg",
+      "analysis_mdcore_rationale_564"
+    ],
+    "35": [
+      "analysis_mdcore_do_rmsf",
+      "analysis_mdcore_rationale_543"
+    ],
+    "36": [
+      "analysis_mdcore_do_salt_bridges",
+      "analysis_mdcore_rationale_675"
+    ],
+    "37": [
+      "analysis_mdcore_do_water_bridges",
+      "analysis_mdcore_rationale_750"
+    ],
+    "38": [
+      "analysis_mdcore_drop_first_frame",
+      "analysis_mdcore_rationale_348"
+    ],
+    "39": [
+      "analysis_mdcore_drop_reference_frame",
+      "analysis_mdcore_rationale_335"
+    ],
+    "40": [
+      "analysis_mdcore_fmt_value",
+      "analysis_mdcore_rationale_361"
+    ],
+    "41": [
+      "analysis_mdcore_image_distance",
+      "analysis_mdcore_rationale_953"
+    ],
+    "42": [
+      "analysis_mdcore_rationale_229",
+      "analysis_mdcore_trend"
+    ],
+    "43": [
+      "analysis_mdcore_rationale_306",
+      "analysis_mdcore_wilson_ci"
+    ],
+    "44": [
+      "analysis_mdcore_rationale_969",
+      "analysis_mdcore_read_trace"
+    ]
+  },
+  "cohesion": {
+    "0": 0.11627906976744186,
+    "1": 0.11740890688259109,
+    "2": 0.13968253968253969,
+    "3": 0.07692307692307693,
+    "4": 0.09057971014492754,
+    "5": 0.1038961038961039,
+    "6": 0.11578947368421053,
+    "7": 0.15441176470588236,
+    "8": 0.13333333333333333,
+    "9": 0.2,
+    "10": 0.16483516483516483,
+    "11": 0.23076923076923078,
+    "12": 0.18181818181818182,
+    "13": 0.2,
+    "14": 0.2222222222222222,
+    "15": 0.25,
+    "16": 0.2857142857142857,
+    "17": 0.2857142857142857,
+    "18": 0.3333333333333333,
+    "19": 0.3333333333333333,
+    "20": 0.3333333333333333,
+    "21": 0.3333333333333333,
+    "22": 0.3333333333333333,
+    "23": 0.5,
+    "24": 0.5,
+    "25": 0.5,
+    "26": 0.5,
+    "27": 0.5,
+    "28": 0.6666666666666666,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0
+  },
+  "gods": [
+    {
+      "id": "prometheus_setup_and_run",
+      "label": "setup_and_run()",
+      "degree": 22
+    },
+    {
+      "id": "analysis_make_report_build_report",
+      "label": "build_report()",
+      "degree": 17
+    },
+    {
+      "id": "analysis_indicator_axes",
+      "label": "_axes()",
+      "degree": 13
+    },
+    {
+      "id": "analysis_indicator_band_colour",
+      "label": "band_colour()",
+      "degree": 13
+    },
+    {
+      "id": "prometheus_main",
+      "label": "main()",
+      "degree": 13
+    },
+    {
+      "id": "analysis_prometheus_main",
+      "label": "main()",
+      "degree": 13
+    },
+    {
+      "id": "analysis_indicator_round",
+      "label": "_round()",
+      "degree": 12
+    },
+    {
+      "id": "prometheus_run_split_fix_merge",
+      "label": "run_split_fix_merge()",
+      "degree": 10
+    },
+    {
+      "id": "analysis_make_report_trend_note",
+      "label": "trend_note()",
+      "degree": 8
+    },
+    {
+      "id": "prometheus_solvate_system",
+      "label": "solvate_system()",
+      "degree": 8
+    }
+  ],
+  "surprises": [
+    {
+      "source": "draw_indicator()",
+      "target": "draw()",
+      "source_files": [
+        "analysis/make_report.py",
+        "analysis/indicator.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `interactive_mode()` connect `main` to `prometheus.py`?",
+      "why": "High betweenness centrality (0.021) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `SELECTED` to the rest of the system?",
+      "why": "1 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `os` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11627906976744186 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `_BoxedSection` connect `_BoxedSection` to `prometheus.py`?",
+      "why": "High betweenness centrality (0.021) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `prometheus.sh` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11740890688259109 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `main()` connect `main` to `solvate_system`, `prometheus.py`?",
+      "why": "High betweenness centrality (0.013) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `indicator.py` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13968253968253969 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

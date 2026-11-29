@@ -1,0 +1,102 @@
+  ! --smoke, --steps were all given. Only the first takes effect (--smoke).
+  ! --vacuum runs with no solvent and no dielectric screening. Long-range electrostatics are
+      far stronger than reality and exposed polar groups are unsolvated, so a
+      compact or flat-looking RMSD here does NOT indicate a stable fold.
+      Results are not comparable to a solvated run or to published values.
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                PROMETHEUS MD                                 ║
+║            Portable Molecular Dynamics for Protein-Ligand Systems            ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+──────────────────────────────────────────────────
+ SETUP
+──────────────────────────────────────────────────
+  Structure : TRY.pdb
+  Mode      : VACUUM
+  Force field: AMBER14 (no water model; vacuum)
+  Timestep  : 4 fs (HMR)
+  Equilibration: 1 ps NVT + 1 ps NVT
+  Production : 20 fs (5 steps)
+  Total      : 0.00 ns (includes 0.00 ns fixed equilibration)
+  Frames     : reporter interval 4.0 fs
+  Temperature: 310.0 K
+  Seed       : 42
+  Trajectory : DCD (vacuum mode)
+──────────────────────────────────────────────────
+
+  ┌─ SMOKE TEST ─────────────────────────────────────────────────────┐
+  │  ! 10-step verification only                                    │
+  │  ! No meaningful sampling                                       │
+  │  ! NOT a simulation result                                      │
+  │  ! Do not use for scientific analysis or reporting              │
+  └────────────────────────────────────────────────────────────────┘
+
+  ──────────────────────────────────────────────────────
+  TOPOLOGY
+  ──────────────────────────────────────────────────────
+    pre-sanitizing PDB input...
+    repairing backbones & protonating...
+    done (304 atoms)
+
+  ──────────────────────────────────────────────────────
+  SOLVATION
+  ──────────────────────────────────────────────────────
+    vacuum mode (no solvent)
+
+  ──────────────────────────────────────────────────────
+  SIMULATION SETUP
+  ──────────────────────────────────────────────────────
+    applying HMR (4.0 Da)...
+       repartitioned 150 H atoms
+    applying restraints to 20 Cα + 0 ligand atoms
+    thermostat: LangevinMiddle
+  Platform: CPU (no GPU platform in this OpenMM build)
+    threads: 3 | expect this to be much slower than a GPU run
+    platform: CPU
+    CPU helper threads: 4
+  │   > energy minimization completed
+  > restraint reference coordinates aligned. Starting shock-free heating.
+  > saved minimized.cif
+
+  ──────────────────────────────────────────────────────
+  EQUILIBRATION
+  ──────────────────────────────────────────────────────
+  > writing heating.dcd (DCD, vacuum mode)
+    NVT heating (1 ps)...  > Resuming directly from production checkpoint. Skipping equilibration phases.
+  > writing production.dcd (DCD, vacuum mode)
+
+  ──────────────────────────────────────────────────────
+  PRODUCTION
+  ──────────────────────────────────────────────────────
+    length: 0.00 ns (5 steps)
+    logging every 5% | checkpoint every 25%
+    checkpoint 40%
+    checkpoint 80%
+    checkpoint 100%
+Production 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 0:00:00
+──────────────────────────────────────────────────
+ COMPLETED
+──────────────────────────────────────────────────
+  Trajectory: production.dcd
+  Frames: ~5 (reporter interval 4.0 fs)
+──────────────────────────────────────────────────
+
+  ──────────────────────────────────────────────────────
+  OUTPUT FILES
+  ──────────────────────────────────────────────────────
+  binding_trace.csv                             236 B
+  heating.dcd                                928.6 KB
+  md.log                                       5.7 KB
+  minimized.cif                               38.2 KB
+  production.dcd                              18.5 KB
+  production_checkpoint.chk                   15.9 KB
+  production_checkpoint_info.txt                 76 B
+  resume_state.json                             218 B
+  system_cache.json                             411 B
+  system_cache.xml                           317.2 KB
+  TOTAL                                        1.3 MB
+
+  Total time: 00:00:03
+──────────────────────────────────────────────────

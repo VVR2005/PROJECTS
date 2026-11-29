@@ -1,0 +1,14 @@
+ligand,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1
+protein,ARG8.A,ARG8.A,ARG8.A,ASP25.A,ASP25.A,GLY27.A,GLY27.A,ALA28.A,ASP29.A,ASP29.A,ASP29.A,ASP30.A,ASP30.A,VAL32.A,VAL32.A,MET46.A,MET46.A,ILE47.A,ILE47.A,GLY48.A,GLY48.A,GLY49.A,GLY49.A,ILE50.A,ILE50.A,ILE50.A,GLY52.A,PHE53.A,PHE53.A,PHE53.A,PRO81.A,VAL82.A,VAL82.A,ILE84.A,ILE84.A,ARG8.B,ARG8.B,ASP25.B,GLY27.B,ALA28.B,ASP29.B,ASP29.B,ASP30.B,ASP30.B,VAL32.B,ILE47.B,ILE47.B,GLY48.B,GLY49.B,ILE50.B,ILE50.B,ILE50.B,PRO81.B,VAL82.B,ILE84.B,ILE84.B
+interaction,HBAcceptor,PiCation,VdWContact,HBDonor,VdWContact,HBDonor,VdWContact,VdWContact,Hydrophobic,HBAcceptor,VdWContact,Hydrophobic,VdWContact,Hydrophobic,VdWContact,Hydrophobic,VdWContact,Hydrophobic,VdWContact,HBDonor,VdWContact,HBDonor,VdWContact,Hydrophobic,HBAcceptor,VdWContact,VdWContact,Hydrophobic,PiStacking,VdWContact,VdWContact,Hydrophobic,VdWContact,Hydrophobic,VdWContact,HBAcceptor,VdWContact,VdWContact,VdWContact,VdWContact,Hydrophobic,VdWContact,Hydrophobic,VdWContact,VdWContact,Hydrophobic,VdWContact,VdWContact,VdWContact,Hydrophobic,HBAcceptor,VdWContact,VdWContact,VdWContact,Hydrophobic,VdWContact
+Pose,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Pose1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,1,0,1,1,0,1,0,1,0,0,1,0,1,0,0,1,1,1,0,1,0,0,0,1,0,0,1,0,1,1,0,1,0,0,0,0
+Pose2,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1,1,1,0,1,0,0,0,1,1,1,0,1,1,0,0,0,1,1,0,0,1,1,0,0,1
+Pose3,0,0,1,1,1,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,1,0,1,0,1,0,1,1,0,1,0,0,0,0,0,1,1,0,1,0,0,1,1,0,0,1
+Pose4,1,1,1,0,0,0,0,1,1,0,1,1,1,0,0,0,0,1,1,1,1,0,1,1,0,1,0,0,0,0,1,1,1,0,0,0,0,0,1,1,0,0,0,1,0,0,1,0,1,1,0,1,0,1,0,0
+Pose5,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,1,1,1,1,0,1,0,1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+Pose6,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,0,0,1,1,1,1,0,1,0,0,0,1,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0
+Pose7,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,1,1,1,0,0,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,0,0,0,1
+Pose8,0,0,0,0,0,0,0,1,1,1,1,1,0,0,1,0,0,1,1,1,1,1,1,1,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0
+Pose9,0,0,1,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1,0,1,0,0,0,0,0,1,1,0,1,0,0,1,1,1,1,1,1,0,1,0,0,1,1
+Pose10,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,0,0,1,1,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0

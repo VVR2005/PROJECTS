@@ -1,0 +1,29 @@
+# config.example.toml
+# ----------------------------------------------------------------------
+# Copy this file to `config.toml` (next to the scripts) to override any
+# default WITHOUT editing code. Only the keys you list are overridden; the rest
+# stay at the values in config.py. Command-line flags still win over this
+# file. To keep the override somewhere else, set PROMETHEUS_CONFIG=/path/to/file.toml.
+#
+# The values shown are the built-in defaults.
+# ----------------------------------------------------------------------
+
+[thresholds]
+hbond_dist_nm    = 0.35        # H...A distance for an H-bond
+hbond_angle_deg  = 120.0       # minimum D-H...A angle for an H-bond
+contact_cutoff_nm = 0.45       # heavy-atom contact distance
+sasa_probe_nm    = 0.14        # SASA probe radius
+
+[report]
+window    = 0.2                # head/tail window as a fraction of the run
+flat_sd   = 0.3                # |tail-head| below this many SD = plateaued
+trend_sd  = 1.0                # |tail-head| at/above this many SD = rising/falling
+indicator_style = "ticks"      # footer status style (see indicator.py)
+
+[names]
+# Add or remove solvent / ion residue names here; one edit covers every script.
+water = ["HOH", "WAT", "SOL", "TIP", "TIP3", "TIP3P", "T3P", "SPC", "TIP4", "TIP4P", "T4P", "SPCE", "H2O"]
+# structural_metals are KEPT (not stripped) during preparation; everything else
+# in `ions` is stripped. Calcium is deliberately not structural by default.
+structural_metals = ["ZN", "ZN2+", "MG", "MG2+", "FE", "FE2+", "FE3+", "CU", "CU2+", "MN", "MN2+", "NI", "NI2+", "CO", "CO2+", "CD", "HG2+"]
+# ions = [ ... ]   # optional: replace the whole ion list

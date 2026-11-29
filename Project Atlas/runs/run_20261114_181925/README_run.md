@@ -1,0 +1,5 @@
+# Run run_20261114_181925\n\n**Date:** Sat Nov 14 06:20:22 PM IST 2026\n\n**Environment**\n\n- python: Python 3.11.16\n- qvina: ./pipeline.sh: line 726: qvina02: command not found
+n/a\n- obabel: Open Babel 3.1.1 -- Jan 23 2026 -- 19:08:30\n- openmm: 8.6.1\n\n## Parameters\n\n| Key | Value |\n|---|---|\n| receptors | 1 |\n| ligands | 1 |\n| engine | qvina-w |\n| exhaustiveness | 8 |\n| modes | 10 |\n| cpu | 4 |\n| jobs | 2 |\n| blind | yes |\n| pH | 7.4 |\n\n## Top hits\n\n```
+label          receptor  ligand    best_affinity  search_sec  total_sec  rc  min_dist  out
+1HSG/1HSG_MK1  1HSG      1HSG_MK1  -9.1           47.515      51.1       0   1.37      /home/vr/Desktop/Project Atlas/runs/run_20261114_181925/docking/1HSG/1HSG_MK1.pdbqt
+```\n\n## Paths\n\n- summary: `/home/vr/Desktop/Project Atlas/runs/run_20261114_181925/summary.csv`\n- poses: `/home/vr/Desktop/Project Atlas/runs/run_20261114_181925/docking`\n- log: `/home/vr/Desktop/Project Atlas/runs/run_20261114_181925/pipeline.log`\n

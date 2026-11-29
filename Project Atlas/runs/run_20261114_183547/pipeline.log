@@ -1,0 +1,54 @@
+Project Atlas · QuickVina 2.5
+receptors=1 ligands=1 engine=qvina-w exh=1 cpu=4 ph=7.4 action=full
+outdir=/home/vr/Desktop/Project Atlas/runs/run_20261114_183547
+MGLTools: /home/vr/Applications/mgltools_x86_64Linux2_1.5.7.tar_/mgltools_x86_64Linux2_1.5.7/MGLToolsPckgs/AutoDockTools/Utilities24/prepare_receptor4.py
+processing 1 file(s)
+
+=== 1HSG.pdb ===
+chains: A, B
+residues: 199 | atoms: 1559
+elements: {'N': 265, 'C': 1014, 'O': 272, 'S': 8}
+waters: 127 | heterogens: {'MK1': 45, 'HOH': 127}
+altlocs: 0 | zero-occupancy atoms: 0 | duplicate atom names: 0
+missing residues: none
+non-standard residues: none
+missing heavy atoms: none
+chain breaks (>2.0 A C-N): 0
+disulfide candidates: none
+pLDDT (CA B-factor): mean 29.35 | min 13.2 | max 59.71
+   >=90: 0.0% | 70-90: 0.0% | 50-70: 3.5% | <50: 96.5%
+repair: waters removed
+repair: hydrogens added at pH 7.4
+cleaned: 198 residues, 3128 atoms -> /home/vr/Desktop/Project Atlas/runs/run_20261114_183547/prepared/1HSG_clean.pdb
+PDBQT (meeko): /home/vr/Desktop/Project Atlas/runs/run_20261114_183547/prepared/1HSG.pdbqt [1848 atoms]
+
+Done: 1/1 prepared with PDBQT
+1 molecule converted
+all-vs-all: 1 receptors x 1 ligands = 1 jobs
+running 1 jobs with 2 workers
+   WARNING: pose clashes (min dist 1.44 A)
+[qvina-w] 1HSG/1HSG_MK1 ...
+   best=-8.5  search=10.192s  total=12.97s  rc=0
+
+Summary -> /home/vr/Desktop/Project Atlas/runs/run_20261114_183547/summary.csv  (1 jobs)
+Best 5:
+     -8.5  1HSG/1HSG_MK1
+  added sheet: summary  (1 rows, 9 cols)  <- summary.csv
+
+Wrote /home/vr/Desktop/Project Atlas/runs/run_20261114_183547/reports/combined_results.xlsx  (1 CSV(s) considered)
+/home/vr/Applications/venv/lib/python3.11/site-packages/MDAnalysis/topology/tables.py:52: DeprecationWarning: Deprecated in version 2.8.0
+MDAnalysis.topology.tables has been moved to MDAnalysis.guesser.tables. This import point will be removed in MDAnalysis version 3.0.0
+  warnings.warn(wmsg, category=DeprecationWarning)
+usage: int.py [-h] --protein PROTEIN --ligand LIGAND [LIGAND ...]
+              [--template TEMPLATE] [--cutoff CUTOFF] [--jobs JOBS]
+              [--threshold THRESHOLD] [--outdir OUTDIR] [--no-protonate]
+              [--pymol PYMOL] [--no-pymol] [--preset {publication,dark_mode}]
+int.py: error: the following arguments are required: --ligand
+/home/vr/Applications/venv/lib/python3.11/site-packages/MDAnalysis/topology/tables.py:52: DeprecationWarning: Deprecated in version 2.8.0
+MDAnalysis.topology.tables has been moved to MDAnalysis.guesser.tables. This import point will be removed in MDAnalysis version 3.0.0
+  warnings.warn(wmsg, category=DeprecationWarning)
+usage: int.py [-h] --protein PROTEIN --ligand LIGAND [LIGAND ...]
+              [--template TEMPLATE] [--cutoff CUTOFF] [--jobs JOBS]
+              [--threshold THRESHOLD] [--outdir OUTDIR] [--no-protonate]
+              [--pymol PYMOL] [--no-pymol] [--preset {publication,dark_mode}]
+int.py: error: the following arguments are required: --ligand

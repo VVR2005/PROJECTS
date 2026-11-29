@@ -1,0 +1,16 @@
+Project Atlas · QuickVina 2.5
+receptors=1 ligands=1 engine=qvina-w exh=8 cpu=4 ph=7.4 action=full
+outdir=/home/vr/Desktop/Project Atlas/runs/run_20261114_181925
+all-vs-all: 1 receptors x 1 ligands = 1 jobs
+[qvina-w] 1HSG/1HSG_MK1 ... (cached, skipped)
+@@PROGRESS\t1\t1\t1HSG/1HSG_MK1\tNA
+
+Summary -> /home/vr/Desktop/Project Atlas/runs/run_20261114_181925/summary.csv  (1 jobs)
+Best 5:
+Traceback (most recent call last):
+  File "/home/vr/Desktop/Project Atlas/run_qvina.py", line 478, in <module>
+    main()
+  File "/home/vr/Desktop/Project Atlas/run_qvina.py", line 474, in main
+    print(f"  {r['best_affinity']:>7}  {r['receptor']}/{r['ligand']}")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to NoneType.__format__

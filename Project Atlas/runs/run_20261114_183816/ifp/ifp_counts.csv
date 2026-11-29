@@ -1,0 +1,12 @@
+ligand,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1,UNL1
+protein,GLN2.A,GLN2.A,GLN2.A,GLY27.A,ALA28.A,ASP29.A,ASP29.A,ASP29.A,ASP30.A,ASP30.A,VAL32.A,LYS45.A,MET46.A,ILE47.A,ILE47.A,GLY48.A,GLY48.A,GLY48.A,GLY49.A,ILE50.A,PHE53.A,PHE53.A,PHE53.A,ASP60.A,ILE72.A,GLY73.A,THR74.A,ARG87.A,ARG87.A,ASN88.A,ASN88.A,ASN88.A,THR91.A,GLN92.A,GLN92.A,THR96.A,ASN98.A,ASN98.A,ASN98.A,PRO1.B,GLN2.B,TRP6.B,TRP6.B,TRP6.B,TRP6.B,GLN7.B,GLN7.B,ARG8.B,ARG8.B,ASP25.B,ILE50.B,ILE50.B,PRO81.B,VAL82.B,THR96.B,THR96.B,ASN98.B,ASN98.B
+interaction,HBDonor,HBAcceptor,VdWContact,VdWContact,VdWContact,Hydrophobic,HBDonor,VdWContact,Hydrophobic,VdWContact,VdWContact,VdWContact,VdWContact,Hydrophobic,VdWContact,HBDonor,HBAcceptor,VdWContact,VdWContact,Hydrophobic,Hydrophobic,PiStacking,VdWContact,VdWContact,VdWContact,VdWContact,VdWContact,HBAcceptor,VdWContact,Hydrophobic,HBDonor,VdWContact,VdWContact,Hydrophobic,VdWContact,VdWContact,Hydrophobic,HBAcceptor,VdWContact,VdWContact,VdWContact,Hydrophobic,HBDonor,PiStacking,VdWContact,Hydrophobic,VdWContact,HBAcceptor,VdWContact,VdWContact,Hydrophobic,VdWContact,VdWContact,VdWContact,HBAcceptor,VdWContact,Hydrophobic,VdWContact
+Pose,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Pose1,0,0,0,0,1,1,0,0,0,0,0,1,2,0,3,1,1,7,1,0,14,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,1,0,0,1,0,0,0,0,0
+Pose2,0,0,0,1,2,2,0,4,1,1,1,0,0,5,3,0,0,2,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,5,0,4,2,0,1,0,0,0,0
+Pose3,0,0,0,0,0,3,1,6,0,0,0,0,0,1,1,0,0,1,0,0,3,0,0,0,0,0,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,3,0,0,3,0,0,1,4,0,0,0,0,0,0,0,0,0
+Pose4,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,1,1,1,2,0,6,0,0,0,0,0,0,0,0,0,8,1,1,3,4,4,0,0,0,0,0,0,0,0,0,0,0
+Pose5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,5,0,0,3,1,5,3,1,1,0,0,0,0,0,0,14,0,2,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pose6,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,1,5,1,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pose7,1,0,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,2
+Pose8,0,1,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,7,1,5,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2

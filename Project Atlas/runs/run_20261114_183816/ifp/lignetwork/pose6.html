@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script type="text/javascript" src="https://unpkg.com/vis-network@9.0.4/dist/vis-network.min.js"></script>
+    <link href="https://unpkg.com/vis-network@9.0.4/dist/dist/vis-network.min.css" rel="stylesheet" type="text/css" />
+    <style type="text/css">
+        body {
+    padding: 0;
+    margin: 0;
+    background: #fff;
+}
+.legend-btn.residues.disabled {
+    background: #b4b4b4 !important;
+    color: #555 !important;
+}
+.legend-btn.interactions.disabled {
+    border-color: #b4b4b4 !important;
+    color: #555 !important;
+}
+
+    </style>
+</head>
+<body>
+    <div id="mynetwork"></div>
+    <div id="networklegend"></div>
+    <script type="text/javascript">
+        /**
+ * ProLIF Ligand Interaction Network Visualization
+ *
+ * JavaScript for rendering the ligand–interaction network,
+ * used by network.py to make an interactive graph.
+ */
+
+// Main function to draw the network graph using vis-network
+// _id: DOM element ID where the network will be rendered
+// nodes: array of node objects
+// edges: array of edge objects
+// options: network configuration options
+function drawGraph(_id, nodes, edges, options) {
+    // get the container element by ID
+    var container = document.getElementById(_id);
+
+    // wrap nodes and edges in vis.DataSet for dynamic updates
+    nodes = new vis.DataSet(nodes);
+    edges = new vis.DataSet(edges);
+
+    // prepare data object for the network
+    var data = { nodes: nodes, edges: edges };
+
+    // instantiate the network
+    var network = new vis.Network(container, data, options);
+
+    // once the graph has stabilized, disable physics to lock layout
+    network.on("stabilizationIterationsDone", function () {
+        network.setOptions({ physics: false });
+    });
+
+    return network;
+}
+
+// Function to create and attach an interactive legend
+// legendId: DOM element ID for the legend container
+// buttons: array of legend button definitions (label, group, color)
+function createLegend(legendId, buttons) {
+    var legend = document.getElementById(legendId);
+
+    // separate containers for residue-type and interaction-type buttons
+    var div_residues = document.createElement('div');
+    var div_interactions = document.createElement('div');
+    var disabled = [];  // track which labels are currently disabled
+
+    // callback to handle click events on legend buttons
+    var legend_callback = function() {
+        // toggle disabled state on the button
+        this.classList.toggle("disabled");
+        var hide = this.classList.contains("disabled");
+        var show = !hide;
+        var btn_label = this.innerHTML;
+
+        // maintain disabled list for filtering logic
+        if (hide) {
+            disabled.push(btn_label);
+        } else {
+            disabled = disabled.filter(x => x !== btn_label);
+        }
+
+        var node_update = [], edge_update = [];
+
+        // if the button belongs to residue types
+        if (this.classList.contains("residues")) {
+            nodes.forEach((node) => {
+                if (node.residue_type === btn_label) {
+                    if (hide && !node.hidden) {
+                        // hide node when its residue type is disabled
+                        node.hidden = true;
+                        node_update.push(node);
+                    } else if (show && node.hidden) {
+                        // show node only if it still has at least one visible edge
+                        var num_edges_active = edges
+                            .filter(x => x.to === node.id)
+                            .map(x => !x.hidden)
+                            .filter(Boolean)
+                            .length;
+                        if (num_edges_active > 0) {
+                            node.hidden = false;
+                            node_update.push(node);
+                        }
+                    }
+                } else if (btn_label === "Water") {
+                    // hide residues only shown for water bridge
+                    res_edges = edges.filter(x => x.to === node.id);
+                    water_res_edges = res_edges.filter(
+                        x => x.components === "water_protein"
+                    );
+                    if (
+                        (water_res_edges.length)
+                        && (water_res_edges.length == res_edges.length)
+                    ) {
+                        node.hidden = hide;
+                        water_res_edges.forEach((edge) => {
+                            edge.hidden = hide;
+                            edge_update.push(edge);
+                        });
+                        node_update.push(node);
+                    }
+                }
+            });
+        } else {
+            // button belongs to interaction types
+            edges.forEach((edge) => {
+                if (edge.interaction_type === btn_label) {
+                    // toggle edge hidden property
+                    edge.hidden = hide;
+                    edge_update.push(edge);
+
+                    // count remaining visible edges for the target node
+                    var num_edges_active = edges
+                        .filter(x => x.to === edge.to && !x.hidden)
+                        .length;
+
+                    // find index of the target node
+                    var ix = nodes.findIndex(x => x.id === edge.to);
+
+                    // only adjust node if its residue type is not disabled
+                    if (!disabled.includes(nodes[ix].residue_type)) {
+                        if (hide && num_edges_active === 0) {
+                            // hide node if no visible edges remain
+                            nodes[ix].hidden = true;
+                            node_update.push(nodes[ix]);
+                        } else if (show && num_edges_active > 0) {
+                            // show node if at least one edge is visible
+                            nodes[ix].hidden = false;
+                            node_update.push(nodes[ix]);
+                        }
+                    }
+                }
+            });
+        }
+        // apply batch updates for both nodes and edges
+        ifp.body.data.nodes.update(node_update);
+        ifp.body.data.edges.update(edge_update);
+    };
+    
+    // build and style buttons for the legend
+    buttons.forEach(function(v) {
+        var div = (v.group === "residues") ? div_residues : div_interactions;
+        var border = (v.group === "interactions") ? "3px dashed " + v.color : "none";
+        var bg = (v.group === "residues") ? v.color : "white";
+
+        var button = document.createElement('button');
+        button.classList.add("legend-btn", v.group);
+        button.innerHTML = v.label;
+
+        Object.assign(button.style, {
+            cursor: "pointer",
+            backgroundColor: bg,
+            color: v.fontcolor,
+            border: border,
+            borderRadius: "5px",
+            padding: "5px",
+            margin: "5px",
+            font: "14px 'Arial', sans-serif",
+        });
+        button.onclick = legend_callback;
+        div.appendChild(button);
+    });
+
+    // attach the two button groups to the legend container
+    legend.appendChild(div_residues);
+    legend.appendChild(div_interactions);
+}
+
+    </script>
+    <script type="text/javascript">
+        // Initialize the network
+        var ifp, legend, nodes, edges, legend_buttons;
+        nodes = [{"id": "ASN98.A", "label": "ASN98.A", "color": "#59bee3", "font": {"color": "black"}, "shape": "box", "borderWidth": 0, "physics": true, "mass": 2, "group": "protein", "residue_type": "Polar"}, {"id": "GLN2.B", "label": "GLN2.B", "color": "#59bee3", "font": {"color": "black"}, "shape": "box", "borderWidth": 0, "physics": true, "mass": 2, "group": "protein", "residue_type": "Polar"}, {"id": "GLN2.A", "label": "GLN2.A", "color": "#59bee3", "font": {"color": "black"}, "shape": "box", "borderWidth": 0, "physics": true, "mass": 2, "group": "protein", "residue_type": "Polar"}, {"id": "PRO1.B", "label": "PRO1.B", "color": "#59e382", "font": {"color": "black"}, "shape": "box", "borderWidth": 0, "physics": true, "mass": 2, "group": "protein", "residue_type": "Aliphatic"}, {"id": "THR96.A", "label": "THR96.A", "color": "#59bee3", "font": {"color": "black"}, "shape": "box", "borderWidth": 0, "physics": true, "mass": 2, "group": "protein", "residue_type": "Polar"}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 0, "x": -0.0034731776037441597, "y": -23.314129077211845, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "O", "shape": "circle", "color": "white", "font": {"color": "red"}, "id": 1, "x": -19.74330309018164, "y": 25.333472251347995, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "H", "shape": "circle", "color": "white", "font": {"color": "grey"}, "id": 2, "x": -71.74327663018097, "y": 32.5620787449515, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 3, "x": -32.263616805025165, "y": -64.7331239121682, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "NH+", "shape": "ellipse", "color": "white", "font": {"color": "blue"}, "id": 4, "x": -154.63925451154935, "y": 20.420227644351566, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 5, "x": -170.78774287387395, "y": -29.534515109583946, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 6, "x": -135.59991079061152, "y": -68.49688764104205, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "NH+", "shape": "ellipse", "color": "white", "font": {"color": "blue"}, "id": 7, "x": -84.26359034502451, "y": -57.50451741856479, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 8, "x": -68.11510198269993, "y": -7.549774664629336, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 9, "x": -103.30293406596232, "y": 31.412597866828882, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 12, "x": -151.74839915293603, "y": -118.45163039497757, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "O", "shape": "circle", "color": "white", "font": {"color": "red"}, "id": 13, "x": -116.56056706967374, "y": -157.41400292643573, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "NH", "shape": "ellipse", "color": "white", "font": {"color": "blue"}, "id": 14, "x": -203.08471959852295, "y": -129.44400061745492, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 16, "x": -238.27255168178542, "y": -90.48162808599682, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 17, "x": -277.23492421324374, "y": -125.66946016925925, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 18, "x": -199.31017915032731, "y": -55.2937960027344, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 19, "x": -273.46038376504805, "y": -51.51925555453864, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 20, "x": -156.55016743712383, "y": 72.88543908765834, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 21, "x": -202.94182982473671, "y": 97.46314567134405, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 22, "x": -247.42257928677503, "y": 69.57564081172312, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "N", "shape": "circle", "color": "white", "font": {"color": "blue"}, "id": 23, "x": -293.81424167438786, "y": 94.153347395409, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 24, "x": -295.72515459996225, "y": 146.6185588387155, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 25, "x": -251.24440513792396, "y": 174.50606369833645, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 26, "x": -204.85274275031114, "y": 149.92835711465065, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 27, "x": 51.99650036239562, "y": -30.5427355708153, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 28, "x": 84.25664398981706, "y": 10.876259264141071, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 29, "x": 136.25661752981642, "y": 3.647652770537647, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "O", "shape": "circle", "color": "white", "font": {"color": "red"}, "id": 30, "x": 168.5167611572378, "y": 45.06664760549397, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "NH", "shape": "ellipse", "color": "white", "font": {"color": "blue"}, "id": 31, "x": 155.99644744239436, "y": -44.99994855802214, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 33, "x": 207.99642098239374, "y": -52.22855505162557, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 34, "x": 232.7131730498299, "y": -98.54628564409836, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 35, "x": 284.4018489843944, "y": -89.35222342266599, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 36, "x": 291.6304554779978, "y": -37.35224988266665, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 37, "x": 335.1108485854043, "y": -7.9293775683359975, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 38, "x": 331.3700902625913, "y": 44.43718358637711, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 39, "x": 284.1489388323719, "y": 67.38087242675954, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 40, "x": 240.66854572496547, "y": 37.95800011242887, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 41, "x": 244.40930404777845, "y": -14.40856104228419, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "O", "shape": "circle", "color": "white", "font": {"color": "red"}, "id": 42, "x": 209.76948420944748, "y": -145.76743707431774, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": "H", "shape": "circle", "color": "white", "font": {"color": "grey"}, "id": 43, "x": 239.1923565237782, "y": -189.24783018172408, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 44, "x": 64.51681407723909, "y": 59.52386059270082, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 45, "x": 96.77695770466036, "y": 100.94285542765724, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 46, "x": 77.0371277920825, "y": 149.590456756217, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 47, "x": 109.2972714195039, "y": 191.00945159117344, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 48, "x": 161.29724495950327, "y": 183.78084509757005, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 49, "x": 181.03707487208135, "y": 135.13324376901033, "fixed": true, "group": "ligand", "borderWidth": 0}, {"label": " ", "shape": "dot", "color": "black", "size": 5.6000000000000005, "id": 50, "x": 148.77693124465978, "y": 93.71424893405371, "fixed": true, "group": "ligand", "borderWidth": 0}, {"id": 3025247580404758538, "x": -148.63140935041937, "y": -115.63660382831658, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 6417716401571415512, "x": -113.44357726715708, "y": -154.59897635977472, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -7940747429584535045, "x": -154.8653889554527, "y": -121.26665696163856, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 2492146480305756977, "x": -119.6775568721904, "y": -160.22902949309673, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 8341471599406726220, "x": -200.71082943596704, "y": 93.90468571438099, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -3659118198894678212, "x": -245.19157889800536, "y": 66.01718085476006, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 4643331732852537377, "x": -205.1728302135064, "y": 101.02160562830711, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 976731724469044360, "x": -249.6535796755447, "y": 73.13410076868618, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -556567796930395480, "x": -249.3887958134699, "y": 65.8643078207141, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 2174331400750457017, "x": -295.78045820108275, "y": 90.44201440439998, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -6739788168873356814, "x": -245.45636276008017, "y": 73.28697380273213, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -7039349308300557369, "x": -291.84802514769297, "y": 97.86468038641802, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -2205620704515139724, "x": -291.5279376844977, "y": 146.77143187276144, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5853218515209823302, "x": -289.6170247589233, "y": 94.30622042945495, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5316469735256544366, "x": -299.9223715154268, "y": 146.46568580466956, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 8727877736999898126, "x": -298.0114585898524, "y": 94.00047436136305, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -1980117324513885034, "x": -249.0134047491543, "y": 170.9476037413734, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -4517207354758714335, "x": -293.49415421119255, "y": 143.06009888175245, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -7200155563378607969, "x": -253.47540552669363, "y": 178.0645236552995, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5145268824051004579, "x": -297.95615498873195, "y": 150.17701879567855, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -5846278487863336950, "x": -206.818959277006, "y": 146.21702412364164, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -7117419024771787542, "x": -253.21062166461883, "y": 170.79473070732743, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -5788139587512276777, "x": -202.88652622361627, "y": 153.63969010565967, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 532360954274901352, "x": -249.2781886112291, "y": 178.21739668934546, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -1463761386240289769, "x": -200.6555258348466, "y": 150.08123014869662, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -340563510211302252, "x": -198.74461290927218, "y": 97.61601870539, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -2900445456272462017, "x": -209.04995966577567, "y": 149.77548408060468, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 8743456345545656535, "x": -207.13904674020125, "y": 97.3102726372981, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -8219126636832222974, "x": 171.8302807440343, "y": 42.48583611530026, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -3576329455129445604, "x": 139.57013711661293, "y": 1.0668412803439344, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 3052361411019909650, "x": 165.2032415704413, "y": 47.64745909568768, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 952837083113377852, "x": 132.94309794301992, "y": 6.228464260731359, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -1650550199774135722, "x": 289.7949603707672, "y": -41.129941997084195, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -7751681616280631408, "x": 242.57380894054785, "y": -18.18625315670174, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 3428409847580966159, "x": 293.4659505852284, "y": -33.5745577682491, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5362296584959245026, "x": 246.24479915500905, "y": -10.630868927866638, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 811676802728998570, "x": 337.46467837055076, "y": -11.407809016928512, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 880391383166637470, "x": 293.9842852631443, "y": -40.830681331259164, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5300504182743733085, "x": 332.75701880025787, "y": -4.450946119743483, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 8317771343381264343, "x": 289.2766256928514, "y": -33.87381843407413, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -6092869512285077848, "x": 335.55941515496835, "y": 44.73644425220215, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 1550407029065670358, "x": 339.30017347778136, "y": -7.630116902510957, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 6883531933232104534, "x": 327.18076537021426, "y": 44.13792292055207, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -8232510360073648385, "x": 330.92152369302727, "y": -8.228638234161037, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 7176569202259582650, "x": 329.5345951553607, "y": 40.659491471959555, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -4240456820199016919, "x": 282.3134437251413, "y": 63.60318031234199, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 7342268892990286447, "x": 333.2055853698219, "y": 48.214875700794664, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -7966060161967358119, "x": 285.9844339396025, "y": 71.15856454117709, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -1996324619322615144, "x": 286.50276861751837, "y": 63.90244097816702, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -2809705622721773122, "x": 243.0223755101119, "y": 34.47956866383635, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -5576639305959092538, "x": 281.7951090472255, "y": 70.85930387535205, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -7581701907449854690, "x": 238.31471593981902, "y": 41.43643156102139, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5999820095210827227, "x": 244.8578706173425, "y": 38.25726077825391, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -8056059441540013472, "x": 248.5986289401555, "y": -14.109300376459151, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 293782149606900435, "x": 236.47922083258842, "y": 37.65873944660383, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -9059614081632555225, "x": 240.2199791554014, "y": -14.707821708109227, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5056326786193243412, "x": 97.35524622414864, "y": 105.10285331085718, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -6393792296706573073, "x": 149.35521976414805, "y": 97.87424681725366, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 3654612930585949442, "x": 96.19866918517208, "y": 96.78285754445729, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 8343769127631964339, "x": 148.1986427251715, "y": 89.55425105085376, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -5897580375452094201, "x": 80.92893589836729, "y": 151.16964314922325, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5539221976467729393, "x": 100.66876581094515, "y": 102.52204182066346, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 6053921268223514204, "x": 73.14531968579772, "y": 148.01127036321077, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -3213510092160439246, "x": 92.88514959837558, "y": 99.36366903465101, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -4921534845981119326, "x": 109.87555993899217, "y": 195.16944947437338, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 6001721275192585682, "x": 161.87553347899154, "y": 187.94084298077001, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -3595779040965852645, "x": 108.71898290001563, "y": 186.8494537079735, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 945686448250152428, "x": 160.718956440015, "y": 179.6208472143701, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 3528276657480334370, "x": 112.61079100630042, "y": 188.42864010097975, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -1734494269877384194, "x": 80.35064737887902, "y": 147.0096452660233, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 4847328093571372002, "x": 105.98375183270738, "y": 193.59026308136714, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -8420697546729533178, "x": 73.72360820528598, "y": 152.1712682464107, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -3510182024073793601, "x": 165.18905306578804, "y": 185.3600314905763, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 7762256226433727594, "x": 184.92888297836612, "y": 136.71243016201657, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -8650143209555343179, "x": 157.4054368532185, "y": 182.2016587045638, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -3253613755292439012, "x": 177.14526676579658, "y": 133.5540573760041, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 5583234445501168491, "x": 184.35059445887785, "y": 132.5524322788166, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 438783215834960085, "x": 152.09045083145628, "y": 91.13343744386, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": -2595324843354214687, "x": 177.72355528528485, "y": 137.71405525920406, "shape": "text", "label": " ", "fixed": true, "physics": false}, {"id": 710114560681424787, "x": 145.46341165786328, "y": 96.29506042424742, "shape": "text", "label": " ", "fixed": true, "physics": false}];
+        edges = [{"from": 43, "to": "GLN2.B", "title": "VdWContact: 2.01\u00c5", "interaction_type": "VdWContact", "color": "#dfab43", "smooth": {"type": "cubicBezier", "roundness": 0.2}, "dashes": [10], "width": 6, "group": "interaction", "components": "ligand_protein"}, {"from": 50, "to": "GLN2.A", "title": "VdWContact: 2.79\u00c5", "interaction_type": "VdWContact", "color": "#dfab43", "smooth": {"type": "cubicBezier", "roundness": 0.2}, "dashes": [10], "width": 6, "group": "interaction", "components": "ligand_protein"}, {"from": 26, "to": "THR96.A", "title": "VdWContact: 2.56\u00c5", "interaction_type": "VdWContact", "color": "#dfab43", "smooth": {"type": "cubicBezier", "roundness": 0.2}, "dashes": [10], "width": 6, "group": "interaction", "components": "ligand_protein"}, {"from": 49, "to": "ASN98.A", "title": "Hydrophobic: 3.66\u00c5", "interaction_type": "Hydrophobic", "color": "#59e382", "smooth": {"type": "cubicBezier", "roundness": 0.2}, "dashes": [10], "width": 6, "group": "interaction", "components": "ligand_protein"}, {"from": 1, "to": "ASN98.A", "title": "HBAcceptor: 3.15\u00c5", "interaction_type": "HBAcceptor", "color": "#59bee3", "smooth": {"type": "cubicBezier", "roundness": 0.2}, "dashes": [10], "width": 6, "group": "interaction", "components": "ligand_protein"}, {"from": 2, "to": "ASN98.A", "title": "VdWContact: 1.79\u00c5", "interaction_type": "VdWContact", "color": "#dfab43", "smooth": {"type": "cubicBezier", "roundness": 0.2}, "dashes": [10], "width": 6, "group": "interaction", "components": "ligand_protein"}, {"from": 38, "to": "PRO1.B", "title": "VdWContact: 2.79\u00c5", "interaction_type": "VdWContact", "color": "#dfab43", "smooth": {"type": "cubicBezier", "roundness": 0.2}, "dashes": [10], "width": 6, "group": "interaction", "components": "ligand_protein"}, {"from": 0, "to": 27, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 0, "to": 3, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 1, "to": 2, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 1, "to": 0, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 3, "to": 7, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 4, "to": 5, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 6, "to": 12, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 6, "to": 5, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 7, "to": 6, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 8, "to": 7, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 8, "to": 9, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 9, "to": 4, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 3025247580404758538, "to": 6417716401571415512, "color": "black", "physics": false, "dashes": false, "group": "ligand", "width": 4}, {"from": -7940747429584535045, "to": 2492146480305756977, "color": "black", "physics": false, "dashes": false, "group": "ligand", "width": 4}, {"from": 14, "to": 16, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 14, "to": 12, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 16, "to": 17, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 16, "to": 19, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 18, "to": 16, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 20, "to": 4, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 20, "to": 21, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 8341471599406726220, "to": -3659118198894678212, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 4643331732852537377, "to": 976731724469044360, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -556567796930395480, "to": 2174331400750457017, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -6739788168873356814, "to": -7039349308300557369, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -2205620704515139724, "to": 5853218515209823302, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 5316469735256544366, "to": 8727877736999898126, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -1980117324513885034, "to": -4517207354758714335, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -7200155563378607969, "to": 5145268824051004579, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -5846278487863336950, "to": -7117419024771787542, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -5788139587512276777, "to": 532360954274901352, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -1463761386240289769, "to": -340563510211302252, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -2900445456272462017, "to": 8743456345545656535, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 28, "to": 44, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 28, "to": 27, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 29, "to": 31, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 29, "to": 28, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": -8219126636832222974, "to": -3576329455129445604, "color": "black", "physics": false, "dashes": false, "group": "ligand", "width": 4}, {"from": 3052361411019909650, "to": 952837083113377852, "color": "black", "physics": false, "dashes": false, "group": "ligand", "width": 4}, {"from": 33, "to": 34, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 33, "to": 31, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 34, "to": 42, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 35, "to": 34, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 36, "to": 35, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": -1650550199774135722, "to": -7751681616280631408, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 3428409847580966159, "to": 5362296584959245026, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 811676802728998570, "to": 880391383166637470, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 5300504182743733085, "to": 8317771343381264343, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -6092869512285077848, "to": 1550407029065670358, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 6883531933232104534, "to": -8232510360073648385, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 7176569202259582650, "to": -4240456820199016919, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 7342268892990286447, "to": -7966060161967358119, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -1996324619322615144, "to": -2809705622721773122, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -5576639305959092538, "to": -7581701907449854690, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 5999820095210827227, "to": -8056059441540013472, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 293782149606900435, "to": -9059614081632555225, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 41, "to": 33, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 42, "to": 43, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": 5056326786193243412, "to": -6393792296706573073, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 3654612930585949442, "to": 8343769127631964339, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 45, "to": 44, "color": "black", "physics": false, "group": "ligand", "width": 4}, {"from": -5897580375452094201, "to": 5539221976467729393, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 6053921268223514204, "to": -3213510092160439246, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -4921534845981119326, "to": 6001721275192585682, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -3595779040965852645, "to": 945686448250152428, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 3528276657480334370, "to": -1734494269877384194, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 4847328093571372002, "to": -8420697546729533178, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -3510182024073793601, "to": 7762256226433727594, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -8650143209555343179, "to": -3253613755292439012, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": 5583234445501168491, "to": 438783215834960085, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}, {"from": -2595324843354214687, "to": 710114560681424787, "color": "black", "physics": false, "dashes": [10], "group": "ligand", "width": 4}];
+        ifp = drawGraph('mynetwork', nodes, edges, {"width": "100%", "height": "500px", "nodes": {"font": {"size": 20}}, "physics": {"barnesHut": {"avoidOverlap": 0.8, "springConstant": 0.1}}});
+        
+        // Create the legend
+        createLegend('networklegend', [{"index": 0, "label": "Aliphatic", "color": "#59e382", "fontcolor": "black", "group": "residues"}, {"index": 1, "label": "Polar", "color": "#59bee3", "fontcolor": "black", "group": "residues"}, {"index": 0, "label": "HBAcceptor", "color": "#59bee3", "fontcolor": "black", "group": "interactions"}, {"index": 1, "label": "Hydrophobic", "color": "#59e382", "fontcolor": "black", "group": "interactions"}, {"index": 2, "label": "VdWContact", "color": "#dfab43", "fontcolor": "black", "group": "interactions"}]);
+    </script>
+</body>
+</html>
